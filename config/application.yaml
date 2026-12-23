@@ -45,11 +45,6 @@ adfs:
       type: adblock
       dialect: adguard
 
-    - name: xndeye web-ad-rule
-      path: https://raw.githubusercontent.com/xndeye/web-ad-rule/master/easylist.txt
-      type: adblock
-      dialect: adguard
-
     - name: xinggsf movie
       path: https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/mv.txt
       type: adblock
