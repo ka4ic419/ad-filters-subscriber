@@ -80,11 +80,6 @@ adfs:
       type: adblock
       dialect: core
 
-    - name: 'xndeye private adblock list'
-      path: 'rule/private.txt'
-      type: adblock
-      dialect: adguard
-
 
   output:
     - name: easylist.txt
